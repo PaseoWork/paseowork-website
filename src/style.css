@@ -170,14 +170,6 @@ footer a:hover,
   font-size: clamp(72px, min(8.4vw, 13svh), 148px);
   letter-spacing: -0.058em;
 }
-.horizon h1::after {
-  content: '';
-  display: inline-block;
-  width: 0.47em;
-  height: 0.079em;
-  background: var(--primary);
-  margin-left: 0.055em;
-}
 .byline {
   margin-top: clamp(5px, 0.65vw, 12px);
   color: var(--ink);
