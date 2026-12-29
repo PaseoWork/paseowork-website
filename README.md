@@ -25,6 +25,8 @@ Playwright uses local Chrome by default. For a machine without Chrome, install C
 
 ## Deployment
 
+The Vercel project `paseowork` tracks [PaseoWork/paseowork-website](https://github.com/PaseoWork/paseowork-website). Pushes to `main` trigger a production deployment to [paseo.kevinzonda.com](https://paseo.kevinzonda.com/). Check the Vercel status on the GitHub commit to see the deployment result.
+
 Vercel builds the site from the repository root. The root `vercel.json` runs `npm ci` and `npm run build`, then publishes `dist/`. It also configures trailing slashes, redirects from the previous Mobile URLs and long-lived caching for hashed assets.
 
 The target hostname is `paseo.kevinzonda.com`. Keep DNS on Cloudflare and use the CNAME target supplied by the Vercel project. To change the hostname, update both `src/pages.ts` and `public/robots.txt`. No runtime server, API keys or GitHub tokens are needed.
