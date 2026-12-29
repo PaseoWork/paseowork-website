@@ -1,0 +1,73 @@
+:root {
+  --sans: Inter, 'PingFang SC', 'Microsoft YaHei', sans-serif;
+  --mono: 'IBM Plex Mono', Consolas, monospace;
+  --canvas: #080a0e;
+  --panel: #101319;
+  --field: #171b22;
+  --bubble: #202631;
+  --ink: #f5f6f9;
+  --muted: #b9beca;
+  --line: #252931;
+  --primary: #86afff;
+  --on-primary: #082540;
+  --selected: #ffffff29;
+  --highlight: #ffffff45;
+  --glass: #1725386e;
+  --strong-glass: #122235db;
+  --soft: #ffffff12;
+  --shade: #030c1830;
+  --reflection: #ffffff38;
+  --stroke: #ffffff36;
+  --veil: #090807de;
+  --white: #fff;
+  --shadow: #0006;
+  --metal: linear-gradient(
+    125deg,
+    #97938f,
+    #373430 10%,
+    #a5a19b 26%,
+    #45413c 39%,
+    #aaa6a0 71%,
+    #393633 91%
+  );
+  --edge: #0b0b0b;
+  --console: #111318;
+  --bar: #1b1d21;
+  --console-fg: #f1f1f1;
+  --console-mid: #a4a7b0;
+  --console-line: #41444b;
+  --console-muted: #24272f;
+  --console-prompt: #ffb184;
+  --console-blue: #8bbdff;
+  --green: #63d6a8;
+  --red: #ff9393;
+  --add: #15332a;
+  --remove: #361e23;
+  --radius: 14px;
+  --capsule: 999px;
+  --fade: 150ms;
+  --move: 220ms;
+  --settle: 360ms cubic-bezier(0.18, 0.93, 0.26, 1.28);
+  color-scheme: dark;
+}
+:root[data-theme='daylight'] {
+  color-scheme: light;
+  --canvas: #f4f6fa;
+  --panel: #fff;
+  --field: #e2edf7;
+  --bubble: #deebfc;
+  --ink: #101e33;
+  --muted: #42556e;
+  --line: #d1deeb;
+  --primary: #0659bc;
+  --on-primary: white;
+  --selected: #ffffffad;
+  --highlight: #ffffffea;
+  --glass: #ffffff38;
+  --strong-glass: #f5fbffe0;
+  --soft: #18345c0e;
+  --shade: #153a651a;
+  --reflection: #fff9;
+  --stroke: #ffffff95;
+  --shadow: #04254536;
+}

@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="96" height="96">
+  <title>Paseo Mobile</title>
+  <defs>
+    <linearGradient id="background" gradientUnits="userSpaceOnUse" x1="20" y1="0" x2="75" y2="100">
+      <stop stop-color="#0A98FF"/>
+      <stop offset="1" stop-color="#0736E9"/>
+    </linearGradient>
+    <linearGradient id="fold" gradientUnits="userSpaceOnUse" x1="43.75" y1="43" x2="41.82" y2="69.86">
+      <stop stop-color="#A3E2FF"/>
+      <stop offset="1" stop-color="#4F8EFF"/>
+    </linearGradient>
+    <linearGradient id="stem" gradientUnits="userSpaceOnUse" x1="20.05" y1="38" x2="20.05" y2="64.1">
+      <stop stop-color="#B9E6FF"/>
+      <stop offset="1" stop-color="#FFFFFF"/>
+    </linearGradient>
+  </defs>
+  <rect width="100" height="100" rx="24" fill="url(#background)"/>
+  <g transform="translate(5 4) scale(.9)" fill="white" fill-rule="evenodd">
+    <path d="M14 83L26 35Q29.5 21 43 21H64C90 21 94 57 65 64L36.25 70L33 83ZM40.25 54L62 49C71 47 70 38 61 38H44.25Z"/>
+    <path fill="url(#fold)" d="M40.25 54L62 49Q68 47.5 68 43C75 49 76 58 70 62Q68 63.5 65 64L36.25 70Z"/>
+    <path d="M26 35Q29.5 21 43 21H64C87 21 93 51 70 62C77 53 71 38 61 38H44.25L24.5 41Z"/>
+    <path fill="url(#stem)" d="M14 83L24.5 41Q28.5 38 37.5 38H44.25L33 83Z"/>
+  </g>
+</svg>

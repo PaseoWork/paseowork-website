@@ -1,0 +1,155 @@
+.btn,
+.segment-shell,
+dialog button,
+.shot svg,
+.command button {
+  background-color: var(--glass);
+  border: 1px solid var(--stroke);
+  box-shadow:
+    inset 0 1px 1px var(--highlight),
+    inset 0 -1px 2px var(--reflection),
+    0 2px 4px var(--shade),
+    0 9px 26px var(--shade);
+  -webkit-backdrop-filter: blur(18px) saturate(155%);
+  backdrop-filter: blur(18px) saturate(155%);
+}
+.segment-shell {
+  position: relative;
+  border-radius: var(--capsule);
+}
+/* The buttons scroll inside this stationary glass surface. */
+.segment-shell {
+  max-width: 100%;
+  min-width: 0;
+  width: fit-content;
+}
+.segment-shell:has(> .glass-layer) {
+  isolation: isolate;
+  -webkit-backdrop-filter: none;
+  backdrop-filter: none;
+  box-shadow: none;
+}
+.glass-layer {
+  position: absolute;
+  inset: -1px;
+  z-index: -1;
+  pointer-events: none;
+  line-height: 0;
+}
+/* Fill the control and replace the library's inline black shadow with the theme shadow. */
+.glass-layer .glass {
+  width: 100%;
+  height: 100%;
+  box-shadow:
+    0 2px 4px var(--shade),
+    0 9px 26px var(--shade) !important;
+}
+.selection {
+  border-radius: var(--capsule);
+  background: var(--selected);
+  box-shadow:
+    inset 0 1px 2px var(--highlight),
+    0 2px 5px var(--shade);
+}
+.btn {
+  padding-inline: 24px;
+  min-height: 54px;
+  letter-spacing: -0.02em;
+}
+.btn.primary {
+  background-color: var(--ink);
+  color: var(--canvas);
+  border-color: var(--highlight);
+  box-shadow:
+    inset 0 1px 3px var(--reflection),
+    0 4px 8px var(--shade),
+    0 9px 20px var(--shade);
+}
+.btn.primary:hover {
+  background-color: color-mix(in srgb, var(--ink) 86%, var(--primary));
+}
+.btn:not(.primary):hover {
+  background-color: var(--selected);
+}
+.btn:hover {
+  translate: 0 -1px;
+}
+.showcase .segment-shell {
+  background-color: color-mix(in srgb, var(--strong-glass) 62%, var(--glass));
+}
+.showcase .segments {
+  position: relative;
+  isolation: isolate;
+  user-select: none;
+  touch-action: pan-y;
+}
+.showcase .segments button {
+  isolation: auto;
+}
+.showcase .segments button[aria-pressed='true'] {
+  cursor: grab;
+}
+.showcase .selection {
+  translate: var(--drag, 0px) 0;
+  transition:
+    translate var(--settle),
+    scale var(--settle);
+}
+.showcase .segments[data-dragging] .selection {
+  transition: none;
+  scale: 1.06;
+  background: var(--selected);
+  box-shadow:
+    inset 0 1px 4px var(--highlight),
+    0 3px 9px var(--shade);
+}
+.showcase .segments[data-dragging] button {
+  cursor: grabbing;
+  scale: 1;
+}
+@media (prefers-reduced-motion: reduce) {
+  .showcase .segments[data-dragging] .selection {
+    scale: 1;
+  }
+}
+.segments button {
+  font-weight: 540;
+  color: var(--ink);
+}
+.segments button:not([aria-pressed='true']):hover {
+  background: var(--soft);
+}
+.options .segment-shell {
+  background-color: var(--soft);
+}
+.step button,
+.reading h2 {
+  letter-spacing: -0.025em;
+}
+
+.gallery .shot,
+.command,
+.docs aside {
+  border: 1px solid var(--line);
+}
+dialog button,
+.shot svg {
+  background-color: var(--strong-glass);
+}
+@supports not (backdrop-filter: blur(8px)) {
+  .btn:not(.primary),
+  .segment-shell {
+    background: var(--panel);
+  }
+}
+@media (prefers-reduced-transparency: reduce), (forced-colors: active) {
+  .showcase .segment-shell,
+  .options .segment-shell,
+  .btn:not(.primary),
+  dialog button,
+  .shot svg,
+  header {
+    background: var(--panel);
+    backdrop-filter: none;
+  }
+}
